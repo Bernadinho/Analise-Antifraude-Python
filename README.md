@@ -1,2 +1,2 @@
 # Analise-Antifraude-Python
-Analise e observação de 6 milhões de transações para identificar fraudes.
+Analysis and observation of 6 million transactions to identify fraud.
